@@ -1,0 +1,317 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description"
+    content="The Modern Barbershop — Luxury urban barbering. Book online for premium cuts and grooming." />
+  <title>The Modern Barber</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap"
+    rel="stylesheet">
+
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Fav icon (optional) -->
+  <link rel="shortcut icon" href="mylogo.png" type="image/x-icon">
+
+</head>
+
+<body>
+  <!-- NAV -->
+  <header class="site-header">
+    <nav class="nav container">
+      <div class="brand">
+        <!-- 👇 Just your logo now -->
+        <img src="mylogo.png" alt="" class="logo-img" />
+      </div>
+
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Haircuts</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=61572697104467" target="_blank"
+            rel="noopener noreferrer">Visit Us</a></li>
+
+      </ul>
+
+  </header>
+  </nav>
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-inner container">
+      <div class="hero-copy">
+        <h1 style="font-family: 'Bebas Neue', sans-serif;">Stay Sharp. Look Fresh.</h1>
+        <p class="lead">
+          Welcome to The Modern Barber, where we offer more than just haircuts. From hair coloring and perms to head and
+          back massages, we provide full grooming and personalized care to help you look and feel your best. Relax,
+          unwind, and leave confident with a fresh, modern style.
+        </p>
+      </div>
+
+      <div class="hero-photo" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section id="about" class="about container">
+    <div class="about-grid">
+      <div class="about-text">
+        <h2 style="font-family: 'Bebas Neue', sans-serif;">About Us</h2>
+
+        <p><strong>The Modern Barber</strong>, proudly owned and managed by <strong>Joemart De Leon</strong>, provides
+          every client with an exceptional grooming experience that combines skill, comfort, and confidence.</p>
+
+        <p>The business was created out of a passion for hairstyling and a desire to provide a space where clients feel
+          confident, refreshed, and valued. <strong>The Modern Barber</strong> brings modern grooming techniques and a
+          personal touch to every haircut, making each visit more than just a routine; it is an experience.</p>
+
+        <p>At <strong>The Modern Barber</strong>, it is not just about haircuts. It is about self-care and leaving every
+          visit feeling your best. Our team of skilled barbers stays updated with the latest trends and uses top-quality
+          products to ensure you look sharp and feel great.</p>
+
+        <p>We believe every visit should be a relaxing and enjoyable experience. Join us and discover why our clients
+          trust <strong>The Modern Barber</strong> for their finest look every time.</p>
+      </div>
+
+
+
+      <div class="about-images">
+        <video autoplay muted loop playsinline
+          style="width:100%; max-height:400px; object-fit:cover; border-radius:8px;">
+          <source src="VID_20251017_012919_058.mp4.mov" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+
+  </section>
+
+  <section id="services" class="services container">
+    <h2>Services</h2>
+
+    <div class="service-grid">
+      <article class="service-card">
+        <img src="gunting.jpg" alt="Haircut" class="service-img" />
+        <h3>Haircut</h3>
+
+        <div class="price">₱150</div>
+      </article>
+
+      <article class="service-card">
+        <img src="Oops!.jpg" alt="Beard Trim" class="service-img" />
+        <h3>Hair Perm</h3>
+
+        <div class="price">₱950</div>
+      </article>
+
+      <article class="service-card">
+        <img src="massae.jpg" alt="Razor Shave" class="service-img" />
+        <h3>Back And Head Massage</h3>
+
+        <div class="price">₱300</div>
+      </article>
+
+      <article class="service-card">
+        <img src="haircolor.jpg" alt="Color & Styling"
+          class="service-img" />
+        <h3>Hair Color</h3>
+
+        <div class="price">₱300</div>
+      </article>
+    </div>
+  </section>
+
+
+
+  <script>
+    document.querySelectorAll('.service-card').forEach(card => {
+      const imgDiv = card.querySelector('.hover-image');
+      const imgUrl = card.dataset.image;
+      if (imgDiv && imgUrl) {
+        imgDiv.style.backgroundImage = `url(${imgUrl})`;
+      }
+    });
+  </script>
+
+  <section class="gallery" id="gallery">
+    <h2>Haircuts</h2>
+
+    <div class="gallery-grid">
+      <div class="gallery-card">
+        <img src="buzz cutt.jpg" alt="Style 1" class="gallery-img">
+        <p class="gallery-name">Buzz cut</p>
+      </div>
+      <div class="gallery-card">
+        <img src="Curly-Crew-Cut.jpg" alt="Style 2" class="gallery-img">
+        <p class="gallery-name">Crew cut</p>
+      </div>
+      <div class="gallery-card">
+        <img src="edgar cut.jpg" alt="Style 3" class="gallery-img">
+        <p class="gallery-name">Edgar cut</p>
+      </div>
+      <div class="gallery-card">
+        <img src="fade cut.jpg" alt="Style 4" class="gallery-img">
+        <p class="gallery-name">Fade cut</p>
+      </div>
+      <div class="gallery-card">
+        <img src="low drop fade.jpg" alt="Style 5" class="gallery-img">
+        <p class="gallery-name">Low drop fade</p>
+      </div>
+      <div class="gallery-card">
+        <img src="low taper fade.jpg" alt="Style 6" class="gallery-img">
+        <p class="gallery-name">High taper fade</p>
+      </div>
+      <div class="gallery-card">
+        <img src="mid fade.jpg" alt="Style 7" class="gallery-img">
+        <p class="gallery-name">Mid fade cut</p>
+      </div>
+      <div class="gallery-card">
+        <img src="blowout.jpg" alt="Style 8" class="gallery-img">
+        <p class="gallery-name">Blowout cut</p>
+      </div>
+      <div class="gallery-card">
+        <img src="army cut.jpg" alt="Style 9" class="gallery-img">
+        <p class="gallery-name">Army cut</p>
+      </div>
+
+      <div class="gallery-card">
+        <img src="mullet.jpg" alt="Style 9" class="gallery-img">
+        <p class="gallery-name">Mullet cut</p>
+      </div>
+      <div class="gallery-card">
+        <img src="two block.jpg" alt="Style 9" class="gallery-img">
+        <p class="gallery-name">Twoblock</p>
+      </div>
+      <div class="gallery-card">
+        <img src="wolf cut.jpg" alt="Style 9" class="gallery-img">
+        <p class="gallery-name">Wolf cut</p>
+      </div>
+      <div class="gallery-card">
+        <img src="barbers.jpg" alt="Style 9" class="gallery-img">
+        <p class="gallery-name">Barbers cut</p>
+      </div>
+      <div class="gallery-card">
+        <img src="low fade nato.jpg" alt="Style 9" class="gallery-img">
+        <p class="gallery-name">Low taper</p>
+      </div>
+      <div class="gallery-card">
+        <img src="fringe fade.jpg" alt="Style 9" class="gallery-img">
+        <p class="gallery-name">Fringe cut</p>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p><strong>
+            <h3>Contact and Location</h3>
+          </strong> </p>
+        <p><strong>Address:</strong> 133 Senatorial Road, Batasan Hills </p>
+        <p>Quezon City, Philippines</p>
+        <p><strong>Phone:</strong> +63 910 072 1259
+        </p>
+        <p><strong>Hours:</strong> Mon–Sun 10:00 — 21:00</p>
+
+        <div class="social">
+          <a href="https://www.instagram.com/quintelajoe" target="_blank" rel="noopener noreferrer"
+            aria-label="Instagram Profile">
+            <img src="instagram.png" alt="In" style="width: 30px; height: auto; border-radius: 8px;">
+          </a>
+
+          <a href="https://www.facebook.com/quintelajoe" target="_blank" rel="noopener noreferrer"
+            aria-label="Facebook">
+            <img src="facebook.png" alt="Facebook" style="width: 30px; height: auto; border-radius: 8px;">
+          </a>
+
+        </div>
+
+        <a href="https://www.facebook.com/profile.php?id=61572697104467" class="inquire-btn" target="_blank"
+          rel="noopener noreferrer">
+          Inquire Now
+        </a>
+
+
+      </div>
+
+      <div class="map-wrapper">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3859.0000000000005!2d121.0974981!3d14.6842833!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397bbbf2118f4f7%3A0x3825fed577c72d0f!2s133-A%20Senatorial%20Rd%2C%20Quezon%20City%2C%201126%20Metro%20Manila!5e0!3m2!1sen!2sph!4v1700000000000"
+          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+
+
+
+      <footer class="site-footer">
+        <div class="footer-inner">
+          <div class="footer-left">
+            © <span id="year"></span> The Modern Barber. All rights reserved.
+          </div>
+
+          <div class="footer-right">
+            Designed by Alejandro Llovido & Kemuel Sam Egido
+          </div>
+        </div>
+      </footer>
+
+
+
+      <!-- SCRIPTS -->
+      <script>
+        // Set year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile nav toggle
+        const navToggle = document.querySelector('.nav-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        navToggle.addEventListener('click', () => {
+          const expanded = navToggle.getAttribute('aria-expanded') === 'true' || false;
+          navToggle.setAttribute('aria-expanded', !expanded);
+          navLinks.classList.toggle('open');
+        });
+
+        // Smooth scroll for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(a => {
+          a.addEventListener('click', function (e) {
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+              e.preventDefault();
+              target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              // close mobile menu when clicking
+              if (navLinks.classList.contains('open')) {
+                navLinks.classList.remove('open');
+                navToggle.setAttribute('aria-expanded', 'false');
+              }
+            }
+          });
+        });
+
+
+      </script>
+
+
+</body>
+
+</html>
